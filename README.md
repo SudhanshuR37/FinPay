@@ -237,11 +237,3 @@ This project demonstrates:
 * Rate limiting
 * Webhook system
 * Reconciliation engine
-
----
-
-# Author
-
-Sudhanshu Randive
-Backend & AI Engineer
-Java | Spring Boot | System Design | Fintech Architecture
